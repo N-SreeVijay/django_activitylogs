@@ -11,6 +11,9 @@ import Welcome from "./pages/Welcome";
 
 import { connectSocket } from "./services/sessionSocket";
 
+
+
+
 function AppRoutes() {
   const location = useLocation();
 
@@ -46,7 +49,9 @@ function AppRoutes() {
           </ProtectedRoute>
         }
       />
+
     </Routes>
+    
   );
 }
 
