@@ -5,10 +5,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 
-Username:
-Email:
-Password:
-Password (again):
+python manage.py createsuperuser
 
 
 daphne -p 8000 backend.asgi:application
